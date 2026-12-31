@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BFJ Games</title>
+<meta name="description" content="BFJ Games, estudio peruano de juegos para celular. Plataformas de precisión en pixel art con 100 niveles.">
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d0620;color:#eee7ff;font:22px/1.45 VT323,monospace}
+.scene{position:relative;min-height:100svh;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(#0d0620,#2a1155 62%,#4b1f7d)}
+.moon{position:absolute;right:12%;top:11%;width:clamp(90px,16vw,170px);aspect-ratio:1;border-radius:50%;background:#d9c2ff;box-shadow:0 0 70px #9a6bff}
+header,.copy{position:relative;padding:24px clamp(20px,6vw,80px)}
+header{font-size:28px;color:#ffd166}
+.copy{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:820px;padding-bottom:210px}
+h1{font-size:clamp(46px,8.5vw,92px);line-height:.95;font-weight:400;margin:0 0 18px;text-wrap:balance}
+p{max-width:34em;margin:0 0 26px}
+.play{align-self:flex-start;max-width:100%;background:#ffd166;color:#1a0b38;text-decoration:none;font-size:28px;padding:10px 24px;box-shadow:6px 6px 0 #0d0620}
+.play:hover{background:#fff}
+a{color:#ffd166}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ground{position:absolute;left:0;right:0;bottom:0;height:86px;background:repeating-linear-gradient(90deg,#0000 0 60px,#0d062088 60px 64px),#43385f;border-top:12px solid #5c8a3c}
+.hero{position:absolute;bottom:82px;left:clamp(20px,6vw,80px);width:86px;animation:walk 9s steps(60) infinite alternate}
+@keyframes walk{to{transform:translateX(min(38vw,420px))}}
+.spikes{position:absolute;right:14%;bottom:86px;width:132px}
+footer{padding:26px clamp(20px,6vw,80px);background:#0d0620}
+footer a{display:inline-block;margin:0 22px 8px 0}
+@media(max-width:700px){.moon{top:20px;right:20px;width:70px}.play{font-size:24px;padding:10px 16px}.copy{justify-content:flex-start;padding-top:50px}}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}}
+</style>
+</head>
+<body>
+<main class="scene">
+<div class="moon"></div>
+<header>BFJ Games</header>
+<div class="copy">
+<h1>Cada salto es una mala idea.</h1>
+<p>Evil Devil Ghost es un juego de plataformas en pixel art: 100 niveles con pisos falsos, picos escondidos y bloques que caen justo cuando ya confiabas. Se juega gratis y sin crear cuenta.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.bfjgames.llc">Descargar en Google Play</a>
+</div>
+<svg class="spikes" viewBox="0 0 132 50" aria-hidden="true"><path fill="#e5484d" d="M0 50 22 0l22 50 22-50 22 50 22-50 22 50z"/></svg>
+<svg class="hero" viewBox="0 0 86 92" aria-hidden="true"><path fill="#0b0712" stroke="#a77bff" stroke-width="3" d="M8 28Q8 4 32 4h22q24 0 24 24v44H66v16H50V72H36v16H20V72H8z"/><path fill="#fff" d="M28 28h10v20H28zM52 28h10v20H52z"/></svg>
+<div class="ground"></div>
+</main>
+<footer><a href="privacidad.html">Política de privacidad</a><a href="mailto:info@bjfgames.com">info@bjfgames.com</a></footer>
+</body>
+</html>
